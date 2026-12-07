@@ -1,0 +1,15 @@
+body { font-family: Arial;font-size: 18px; margin: 0; background: #f4f4f4; }
+header { background: #4a00e0; color: white; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; }
+header a { color: white; text-decoration: none; margin-left: 15px; font-weight: bold; }
+.logo { font-weight: bold; font-size: 19px; }
+.hero { background: #580eec; color: white; text-align: center; padding: 80px 20px; }
+.hero span { color: #ffd700; }
+section { background: white; margin: 20px; padding: 80px; border-radius: 10px; }
+h2 { color: #4a00e0; }
+.btn { background: white; color: #4a00e0; padding: 10px 20px; text-decoration: none; border-radius: 20px; font-weight: bold; display: inline-block; margin: 5px; }
+.btn2 { background: #ffd700; color: black; }
+.bar { background: #ddd; height: 12px; border-radius: 10px; margin-bottom: 10px; }
+.fill { background: #4a00e0; height: 12px; border-radius: 10px; }
+.card { border: 1px solid #ddd; padding: 15px; border-radius: 10px; }
+.card span { background: #eee; padding: 5px 13px; border-radius: 15px; font-size: 18px; }
+footer { text-align: center; padding: 15px; }
